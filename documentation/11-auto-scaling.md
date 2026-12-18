@@ -46,7 +46,7 @@ Deploy and automatically manage multiple EC2 web servers across two Availability
 
 ![Healthy Targets](../screenshots/11-healthy-targets.png)
 
-![Application Dashboard](../screenshots/11-live-website.png)
+![Application Dashboard](../screenshots/11-live-websiteb.png)
 
 ## Next Step
 
