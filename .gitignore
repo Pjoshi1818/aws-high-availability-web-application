@@ -1,0 +1,18 @@
+# AWS credentials and private keys
+.aws/
+*.pem
+*.key
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Terraform sensitive files (if used later)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
