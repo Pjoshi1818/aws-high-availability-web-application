@@ -351,6 +351,10 @@ This is a learning-oriented deployment rather than a production-ready service.
 - [x] Final confirmation of replacement target health
 - [x] Resource Cleanup
 
+
+## Live Application Preview
+![Live Application](../screenshots/11-live-websiteb.png)
+
 ## Resource Cleanup
 
 After saving screenshots and confirming the final test state, delete the resources in dependency order:
